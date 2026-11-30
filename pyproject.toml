@@ -1,0 +1,21 @@
+[project]
+name = "student-desk"
+version = "1.0.0"
+requires-python = ">=3.12"
+authors = [
+    { name = "YoungSyntax-netizen", email = "theboylinda@gmail.com" }
+]
+dependencies = ["flet"]
+description = "A calm student planner for assignments, class schedules, and study notes."
+
+[dependency-groups]
+dev = ["flet-cli", "flet-desktop", "flet-web"]
+
+[tool.flet.metadata]
+title = "Student Desk"
+
+[tool.flet]
+org = "dev.flet"
+company = "YoungSyntax-netizen"
+copyright = "Copyright (C) 2026 by YoungSyntax-netizen"
+product = "Student Desk"
